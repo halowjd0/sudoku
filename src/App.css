@@ -1,0 +1,140 @@
+.app {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: 2.4rem;
+  letter-spacing: 0.1em;
+}
+
+.controls {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.controls button {
+  text-transform: capitalize;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #4b4b6b;
+  background: #26264a;
+  color: inherit;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.controls button:hover {
+  background: #33335e;
+}
+
+.controls button.active {
+  background: #5b5bd6;
+  border-color: #5b5bd6;
+}
+
+.banner {
+  margin: 0 auto 1rem;
+  padding: 0.6rem 1rem;
+  background: #1f7a4d;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.board {
+  display: inline-block;
+  background: #0f0f23;
+  border: 3px solid #7c7cf0;
+  border-radius: 6px;
+  outline: none;
+}
+
+.row {
+  display: flex;
+}
+
+.cell {
+  width: 44px;
+  height: 44px;
+  font-size: 1.3rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #33335e;
+  background: #16163a;
+  color: #c9c9ff;
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.1s ease;
+}
+
+.cell.given {
+  color: #ffffff;
+  font-weight: 700;
+  background: #202048;
+  cursor: default;
+}
+
+.cell.editable {
+  color: #7c7cf0;
+}
+
+.cell.selected {
+  background: #3a3a80;
+}
+
+.cell.conflict {
+  background: #6b1f2e;
+  color: #ffb3c0;
+}
+
+.cell.box-right {
+  border-right: 2px solid #7c7cf0;
+}
+
+.cell.box-bottom {
+  border-bottom: 2px solid #7c7cf0;
+}
+
+.numpad {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.5rem;
+  max-width: 400px;
+  margin: 1.25rem auto 0;
+}
+
+.numpad button {
+  padding: 0.7rem 0;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  border: 1px solid #4b4b6b;
+  background: #26264a;
+  color: inherit;
+  cursor: pointer;
+}
+
+.numpad button:hover:not(:disabled) {
+  background: #33335e;
+}
+
+.numpad button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.numpad .erase {
+  grid-column: span 2;
+}
+
+.hint {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
